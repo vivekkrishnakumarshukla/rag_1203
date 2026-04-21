@@ -1,0 +1,18 @@
+Scenario: Successful Login to Complete Checkout Flow
+Given the user is on login page
+When the user enters valid username and password
+And clicks login button
+Then the dashboard should be displayed
+And add item to cart
+And open cart
+And click checkout
+And fill checkout information
+And click continue
+And click finish
+Then order should be completed
+
+Scenario: Invalid Login
+Given the user is on login page
+When the user enters invalid username and password
+And clicks login button
+Then an error message should be displayed

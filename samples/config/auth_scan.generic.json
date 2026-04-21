@@ -1,0 +1,10 @@
+{
+  "login_url": "",
+  "username_selector": "",
+  "password_selector": "",
+  "submit_selector": "",
+  "post_login_wait_for_url": "",
+  "username_env": "DOM_USERNAME",
+  "password_env": "DOM_PASSWORD",
+  "extra_wait_ms": 1000
+}
